@@ -36,5 +36,6 @@
     "tailwindcss": "^4.0.0",
     "typescript": "latest",
     "vitest": "latest"
-  }
+  },
+  "packageManager": "pnpm@12.28.0"
 }
